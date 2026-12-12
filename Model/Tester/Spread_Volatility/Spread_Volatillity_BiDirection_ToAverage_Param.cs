@@ -10,8 +10,8 @@ namespace Test.Model.Tester.Spread_Volatility
     public class Spread_Volatillity_BiDirection_ToAverage_Param
     {
 
-        public string FileName = "SIU6_history.csv"; //имя файла
-        public decimal InitialDeposit { get; set; } = 11000; //начальный депозит в деньгах
+        public string FileName = "SiU6_history.csv"; //имя файла
+        public decimal InitialDeposit { get; set; } = 15000; //начальный депозит в деньгах
 
         public decimal InitialMargin { get; set; } = 11000; //начальный депозит в деньгах
         public int Period { get; set; } = 300; //период осреднения средней линии

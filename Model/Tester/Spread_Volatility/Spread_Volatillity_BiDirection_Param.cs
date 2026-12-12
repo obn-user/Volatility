@@ -10,7 +10,7 @@ namespace Test.Model.Tester.Spread_Volatility
     public class Spread_Volatillity_BiDirection_Param
     {
 
-        public string FileName = "SiU6_history.csv"; //имя файла
+        public string FileName = "2.csv"; //имя файла
         public decimal InitialDeposit { get; set; } = 15000; //начальный депозит в деньгах
 
         public decimal InitialMargin { get; set; } = 11000; //начальный депозит в деньгах
