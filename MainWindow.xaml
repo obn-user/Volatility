@@ -17,6 +17,7 @@
         </Grid.RowDefinitions>
 
         <StackPanel Grid.Row="0" Margin="10">
+            
             <TextBlock Text="Выгрузка котировок с Московской биржи (MOEX)" HorizontalAlignment="Center" FontSize="16" FontWeight="SemiBold"/>
             <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,4,0,10">
                 <TextBlock Text="Тикер:" VerticalAlignment="Center" Margin="0,0,5,0"/>

@@ -49,10 +49,12 @@ namespace Test.ViewModel
 
 
 
-        public MainViewModel(
+        public MainViewModel
+            (
        IEnumerable<IVolatilityStrategy> strategies,
        IDialogService dialogService,
-       IMoexDataDownloader moexDownloader)
+       IMoexDataDownloader moexDownloader
+            )
         {
             _dialogService = dialogService;
             _moexDownloader = moexDownloader;
