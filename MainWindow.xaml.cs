@@ -1,4 +1,5 @@
-﻿using ScottPlot.Plottables;
+﻿using ScottPlot.Colormaps;
+using ScottPlot.Plottables;
 using System.Windows;
 using Test.Model.DataFormat;
 using Test.ViewModel;
@@ -28,9 +29,10 @@ namespace Test
             foreach (var item in plotData.plotIndicators)
             {
                 var line = MainPlot.Plot.Add.ScatterLine(plotData.Dates, item.indicator);
+                
                 line.LegendText = item.indicatorName;
                 line.LineWidth = 1;
-                line.MarkerSize = 0;
+                line.MarkerSize = 4;
                 line.Color = MainPlot.Plot.Add.GetNextColor();
             }
 
