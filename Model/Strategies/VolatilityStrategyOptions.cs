@@ -4,9 +4,9 @@
     {
         public string FileName { get; init; } = "SiU6_history.csv";
         public string SecurityCode { get; init; } = "Si";
-        public decimal InitialDeposit { get; init; } = 20000m;
+        public decimal InitialDeposit { get; init; } = 200m;
         public decimal InitialContracts { get; init; } = 0m;
-        public decimal InitialMargin { get; init; }= 10000m;
+        public decimal InitialMargin { get; init; }= 100m;
         public int Period { get; init; } = 200;
         public decimal NumberOfStandardDeviations { get; init; } = 1m;
     }
